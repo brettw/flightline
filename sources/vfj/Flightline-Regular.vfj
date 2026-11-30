@@ -38409,10 +38409,6 @@
             "elements": [
               {
                 "elementData": {
-                }
-              },
-              {
-                "elementData": {
                   "component": {
                     "glyphName": "quotesinglbase"
                   }
@@ -38432,10 +38428,6 @@
             "advanceWidth": 700,
             "color": "#bac000",
             "elements": [
-              {
-                "elementData": {
-                }
-              },
               {
                 "elementData": {
                   "component": {
@@ -38464,10 +38456,6 @@
             "advanceWidth": 700,
             "color": "#3989c2",
             "elements": [
-              {
-                "elementData": {
-                }
-              },
               {
                 "elementData": {
                   "component": {

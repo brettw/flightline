@@ -142062,9 +142062,105 @@
         ],
         "name": "ogonekcomb",
         "unicode": "0328"
+      },
+      {
+        "layers": [
+          {
+            "advanceWidth": 1200,
+            "color": "#00cce5",
+            "elements": [
+              {
+                "elementData": {
+                  "contours": [
+                    {
+                      "nodes": [
+                        "100 1327",
+                        "1100 750",
+                        "794.637 574.724  100 173  100 173"
+                      ]
+                    }
+                  ]
+                }
+              }
+            ],
+            "name": "Regular"
+          }
+        ],
+        "name": "blackmediumpointingtriangleright",
+        "unicode": "23f5"
+      },
+      {
+        "layers": [
+          {
+            "advanceWidth": 1200,
+            "color": "#00cce5",
+            "elements": [
+              {
+                "component": {
+                  "glyphName": "blackmediumpointingtriangleright"
+                },
+                "transform": {
+                  "xOffset": 1200,
+                  "xScale": -1
+                }
+              }
+            ],
+            "name": "Regular"
+          }
+        ],
+        "name": "blackmediumpointingtriangleleft",
+        "unicode": "23f4"
+      },
+      {
+        "layers": [
+          {
+            "advanceWidth": 1200,
+            "color": "#00cce5",
+            "elements": [
+              {
+                "elementData": {
+                  "contours": [
+                    {
+                      "nodes": [
+                        "23 250",
+                        "600 1250",
+                        "775.276 944.637  1177 250  1177 250"
+                      ]
+                    }
+                  ]
+                }
+              }
+            ],
+            "name": "Regular"
+          }
+        ],
+        "name": "blackmediumpointingtriangleup",
+        "unicode": "23f6"
+      },
+      {
+        "layers": [
+          {
+            "advanceWidth": 1200,
+            "color": "#00cce5",
+            "elements": [
+              {
+                "component": {
+                  "glyphName": "blackmediumpointingtriangleup"
+                },
+                "transform": {
+                  "yOffset": 1500,
+                  "yScale": -1
+                }
+              }
+            ],
+            "name": "Regular"
+          }
+        ],
+        "name": "blackmediumpointingtriangledown",
+        "unicode": "23f7"
       }
     ],
-    "glyphsCount": 1772,
+    "glyphsCount": 1776,
     "hinting": {
       "codePPM": 80,
       "gasp": [
@@ -142994,7 +143090,7 @@
       }
     ],
     "meta": {
-      "metaBuild": "9809",
+      "metaBuild": "9820",
       "metaCreator": true,
       "metaFormatVersion": 8
     },
