@@ -125521,9 +125521,9 @@
       "tfn": "Flightline Code",
       "trademark": "PolarSys, PolarSys B612 and B612 are trademarks of The Eclipse Foundation",
       "unicodeRange": "00000000000400001000b97980000083",
-      "version": "Version 0.051",
+      "version": "Version 0.052",
       "versionMajor": 0,
-      "versionMinor": 51,
+      "versionMinor": 52,
       "year": 2012
     },
     "instances": [
