@@ -2070,7 +2070,7 @@
         "layers": [
           {
             "advanceHeight": 1600,
-            "advanceWidth": 900,
+            "advanceWidth": 1150,
             "color": "#bac000",
             "elements": [
               {
@@ -2078,8 +2078,8 @@
                   "contours": [
                     {
                       "nodes": [
-                        "805 600",
-                        "778 445",
+                        "1055 600",
+                        "1028 445",
                         "278 445",
                         "305 600"
                       ]
@@ -2092,7 +2092,7 @@
           },
           {
             "advanceHeight": 1600,
-            "advanceWidth": 900,
+            "advanceWidth": 1150,
             "color": "#ff34ff",
             "elements": [
               {
@@ -2100,10 +2100,10 @@
                   "contours": [
                     {
                       "nodes": [
-                        "861 624",
-                        "821 400",
-                        "194 400",
-                        "234 624"
+                        "1060 624",
+                        "1020 400",
+                        "270 400",
+                        "310 624"
                       ]
                     }
                   ]
@@ -2115,7 +2115,7 @@
           },
           {
             "advanceHeight": 1600,
-            "advanceWidth": 900,
+            "advanceWidth": 1150,
             "color": "#fe4a46",
             "elements": [
               {
@@ -2123,10 +2123,10 @@
                   "contours": [
                     {
                       "nodes": [
-                        "758.333 580",
-                        "742.167 482.5",
-                        "348 482.5",
-                        "364.167 580"
+                        "1051.33 580",
+                        "1035.17 482.5",
+                        "285 482.5",
+                        "301.167 580"
                       ]
                     }
                   ]
@@ -68378,7 +68378,7 @@
       "license": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: http://scripts.sil.org/OFL",
       "licenseURL": "http://scripts.sil.org/OFL",
       "manufacturer": "AIRBUS",
-      "sgn": "Flightline Thin",
+      "sgn": "Flightline",
       "tfn": "Flightline",
       "trademark": "PolarSys, PolarSys B612 and B612 are trademarks of The Eclipse Foundation",
       "unicodeRange": "00000000000000005000e0fb800000af",
@@ -72214,7 +72214,7 @@
             {
               "name": "fig",
               "position": 1520,
-              "tagsString": "uc,fig",
+              "tagsString": "fig,uc",
               "value": 5
             }
           ],
@@ -74055,7 +74055,7 @@
       }
     ],
     "meta": {
-      "metaBuild": "9820",
+      "metaBuild": "9825",
       "metaCreator": true,
       "metaFormatVersion": 8
     },
