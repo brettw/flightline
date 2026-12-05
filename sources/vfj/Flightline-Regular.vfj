@@ -5517,7 +5517,9 @@
                       "nodes": [
                         "1100 1211",
                         "1100 1036",
+                        "413 670",
                         "335 650",
+                        "412 630",
                         "1100 266",
                         "1100 91",
                         "200 548",
@@ -5542,7 +5544,9 @@
                       "nodes": [
                         "1137 1277",
                         "1137 1009",
-                        "470 654",
+                        "520 681",
+                        "407 650",
+                        "520 628",
                         "1137 302",
                         "1137 34",
                         "130 545",
@@ -5566,13 +5570,15 @@
                   "contours": [
                     {
                       "nodes": [
-                        "1069 1156",
-                        "1069 1059",
-                        "273 647",
-                        "1069 236",
-                        "1069 139",
-                        "229 571",
-                        "229 726"
+                        "1079 1168",
+                        "1079 1064",
+                        "392 691",
+                        "249 650",
+                        "392 609",
+                        "1079 234",
+                        "1079 132",
+                        "225 602",
+                        "225 698"
                       ]
                     }
                   ]
@@ -5744,13 +5750,15 @@
                   "contours": [
                     {
                       "nodes": [
+                        "1100 757",
+                        "1100 548",
                         "200 91",
                         "200 266",
+                        "888 630",
                         "965 650",
+                        "887 670",
                         "200 1036",
-                        "200 1211",
-                        "1100 757",
-                        "1100 548"
+                        "200 1211"
                       ]
                     }
                   ]
@@ -5769,13 +5777,15 @@
                   "contours": [
                     {
                       "nodes": [
-                        "160 34",
-                        "160 302",
-                        "827 654",
-                        "160 1009",
-                        "160 1278",
-                        "1167 770",
-                        "1167 545"
+                        "1137 770",
+                        "1137 545",
+                        "130 34",
+                        "130 302",
+                        "747 628",
+                        "860 650",
+                        "747 681",
+                        "130 1009",
+                        "130 1277"
                       ]
                     }
                   ]
@@ -5795,13 +5805,15 @@
                   "contours": [
                     {
                       "nodes": [
-                        "231 139",
-                        "231 236",
-                        "1027 647",
-                        "231 1059",
-                        "231 1156",
-                        "1071 726",
-                        "1071 571"
+                        "1079 698",
+                        "1079 602",
+                        "225 132",
+                        "225 234",
+                        "912 609",
+                        "1055 650",
+                        "912 691",
+                        "225 1064",
+                        "225 1168"
                       ]
                     }
                   ]
@@ -73241,7 +73253,7 @@
       "license": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: http://scripts.sil.org/OFL",
       "licenseURL": "http://scripts.sil.org/OFL",
       "manufacturer": "AIRBUS",
-      "sgn": "Flightline Thin",
+      "sgn": "Flightline",
       "tfn": "Flightline",
       "trademark": "PolarSys, PolarSys B612 and B612 are trademarks of The Eclipse Foundation",
       "unicodeRange": "00000000000000005000e0fb800000af",
@@ -73283,7 +73295,7 @@
           "ascender": 1600,
           "capsHeight": 1500,
           "descender": -500,
-          "ffn": "Flightline Regular",
+          "ffn": "Flightline Regular 2",
           "fontStemsH": [
             {
               "name": "Hstem",
@@ -74083,12 +74095,12 @@
             "superscript_y_size": 1399
           },
           "panose": "2 11 6 6 5 0 0 2 0 4",
-          "psn": "Flightline-Regular",
+          "psn": "Flightline-Regular2",
           "safeBottom": 712,
           "safeTop": 1934,
           "sgn": "Flightline",
           "slope_name": "Plain",
-          "tsn": "Regular",
+          "tsn": "Regular 2",
           "ttStemsH": [
             {
               "deltas": {
