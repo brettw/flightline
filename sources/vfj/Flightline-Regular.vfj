@@ -57718,19 +57718,20 @@
                         "900 160",
                         "100 160"
                       ]
-                    },
-                    {
-                      "nodes": [
-                        "874 754",
-                        "753 754",
-                        "499 1017",
-                        "253 755",
-                        "123 755",
-                        "456 1107",
-                        "534 1117"
-                      ]
                     }
                   ]
+                }
+              },
+              {
+                "component": {
+                  "glyphName": "asciicircum"
+                },
+                "nonSpacing": true,
+                "transform": {
+                  "xOffset": 50,
+                  "xScale": 0.6,
+                  "yOffset": 207,
+                  "yScale": 0.6
                 }
               }
             ],
@@ -57759,19 +57760,20 @@
                         "909 160",
                         "109 160"
                       ]
-                    },
-                    {
-                      "nodes": [
-                        "933 727",
-                        "727 727",
-                        "508 915",
-                        "299 728",
-                        "82 728",
-                        "439 1104",
-                        "564 1120"
-                      ]
                     }
                   ]
+                }
+              },
+              {
+                "component": {
+                  "glyphName": "asciicircum"
+                },
+                "nonSpacing": true,
+                "transform": {
+                  "xOffset": 59,
+                  "xScale": 0.6,
+                  "yOffset": 207,
+                  "yScale": 0.6
                 }
               }
             ],
@@ -57801,19 +57803,20 @@
                         "893 160",
                         "93 160"
                       ]
-                    },
-                    {
-                      "nodes": [
-                        "826 777",
-                        "775 777",
-                        "492 1102",
-                        "215 778",
-                        "157 778",
-                        "470 1110",
-                        "509 1115"
-                      ]
                     }
                   ]
+                }
+              },
+              {
+                "component": {
+                  "glyphName": "asciicircum"
+                },
+                "nonSpacing": true,
+                "transform": {
+                  "xOffset": 46,
+                  "xScale": 0.6,
+                  "yOffset": 206,
+                  "yScale": 0.6
                 }
               }
             ],
@@ -73238,7 +73241,7 @@
       "license": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: http://scripts.sil.org/OFL",
       "licenseURL": "http://scripts.sil.org/OFL",
       "manufacturer": "AIRBUS",
-      "sgn": "Flightline",
+      "sgn": "Flightline Thin",
       "tfn": "Flightline",
       "trademark": "PolarSys, PolarSys B612 and B612 are trademarks of The Eclipse Foundation",
       "unicodeRange": "00000000000000005000e0fb800000af",
