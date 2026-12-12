@@ -4,8 +4,8 @@
       {
         "axisGraph": {
           "150": 100,
-          "300": 200,
-          "350": 300,
+          "233": 200,
+          "317": 300,
           "400": 400,
           "550": 500,
           "700": 700
@@ -68398,7 +68398,7 @@
         "sgn": "Flightline",
         "tsn": "Italic",
         "weight": 400,
-        "weight_name": "Normal",
+        "weight_name": "Regular",
         "width_name": "Normal"
       },
       {
@@ -68412,6 +68412,54 @@
         "tsn": "Bold Italic",
         "weight": 700,
         "weight_name": "Bold",
+        "width_name": "Normal"
+      },
+      {
+        "italic": true,
+        "location": {
+          "wt": 550
+        },
+        "name": "MediumItalic",
+        "sgn": "Flightline Medium",
+        "tsn": "Medium Italic",
+        "weight": 500,
+        "weight_name": "Medium",
+        "width_name": "Normal"
+      },
+      {
+        "italic": true,
+        "location": {
+          "wt": 150
+        },
+        "name": "ThinItalic",
+        "sgn": "Flightline Thin",
+        "tsn": "Thin Italic",
+        "weight": 100,
+        "weight_name": "Thin",
+        "width_name": "Normal"
+      },
+      {
+        "italic": true,
+        "location": {
+          "wt": 317
+        },
+        "name": "LightItalic",
+        "sgn": "Flightline Light",
+        "tsn": "Light Italic",
+        "weight": 300,
+        "weight_name": "Light",
+        "width_name": "Normal"
+      },
+      {
+        "italic": true,
+        "location": {
+          "wt": 233
+        },
+        "name": "ExtraLightItalic",
+        "sgn": "Flightline ExtraLight",
+        "tsn": "ExtraLight Italic",
+        "weight": 200,
+        "weight_name": "Extra Light",
         "width_name": "Normal"
       }
     ],
@@ -69626,7 +69674,7 @@
           ],
           "underlinePosition": -250,
           "underlineThickness": 100,
-          "weight": 150,
+          "weight": 100,
           "weight_name": "Thin",
           "width": 5,
           "width_name": "Normal",
@@ -72030,26 +72078,6 @@
               },
               "name": "Y: 200",
               "value": 200
-            },
-            {
-              "deltas": {
-                "3": 24,
-                "4": 34,
-                "5": 43,
-                "6": 51
-              },
-              "name": "Y: 216",
-              "value": 216
-            },
-            {
-              "deltas": {
-                "3": 24,
-                "4": 34,
-                "5": 43,
-                "6": 49
-              },
-              "name": "Y: 228",
-              "value": 228
             }
           ],
           "ttStemsV": [
@@ -72062,16 +72090,6 @@
               },
               "name": "X: 100",
               "value": 100
-            },
-            {
-              "deltas": {
-                "3": 38,
-                "4": 67,
-                "5": 86,
-                "6": 95
-              },
-              "name": "X: 116",
-              "value": 116
             },
             {
               "deltas": {
@@ -72092,16 +72110,6 @@
               },
               "name": "X: 200",
               "value": 200
-            },
-            {
-              "deltas": {
-                "3": 14,
-                "4": 19,
-                "5": 25,
-                "6": 30
-              },
-              "name": "X: 369",
-              "value": 369
             }
           ],
           "ttZonesB": [
@@ -73919,26 +73927,6 @@
             },
             {
               "deltas": {
-                "3": 55,
-                "4": 88,
-                "5": 113,
-                "6": 138
-              },
-              "name": "Y: 80",
-              "value": 80
-            },
-            {
-              "deltas": {
-                "3": 37,
-                "4": 46,
-                "5": 60,
-                "6": 79
-              },
-              "name": "Y: 140",
-              "value": 140
-            },
-            {
-              "deltas": {
                 "3": 37,
                 "4": 46,
                 "5": 60,
@@ -73946,16 +73934,6 @@
               },
               "name": "Y: 150",
               "value": 150
-            },
-            {
-              "deltas": {
-                "3": 29,
-                "4": 46,
-                "5": 60,
-                "6": 69
-              },
-              "name": "Y: 160",
-              "value": 160
             },
             {
               "deltas": {
@@ -73982,32 +73960,12 @@
             {
               "deltas": {
                 "3": 37,
-                "4": 67,
-                "5": 86,
-                "6": 93
-              },
-              "name": "X: 119",
-              "value": 119
-            },
-            {
-              "deltas": {
-                "3": 37,
                 "4": 46,
                 "5": 60,
                 "6": 74
               },
               "name": "X: 150",
               "value": 150
-            },
-            {
-              "deltas": {
-                "3": 29,
-                "4": 46,
-                "5": 60,
-                "6": 69
-              },
-              "name": "X: 161",
-              "value": 161
             },
             {
               "deltas": {

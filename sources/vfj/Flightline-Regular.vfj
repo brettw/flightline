@@ -4,8 +4,8 @@
       {
         "axisGraph": {
           "150": 100,
-          "300": 200,
-          "350": 300,
+          "233": 200,
+          "317": 300,
           "400": 400,
           "550": 500,
           "700": 700
@@ -73310,7 +73310,7 @@
         "sgn": "Flightline",
         "tsn": "Regular",
         "weight": 400,
-        "weight_name": "Normal",
+        "weight_name": "Regular",
         "width_name": "Normal"
       },
       {
@@ -73323,6 +73323,50 @@
         "tsn": "Bold",
         "weight": 700,
         "weight_name": "Bold",
+        "width_name": "Normal"
+      },
+      {
+        "location": {
+          "wt": 550
+        },
+        "name": "Medium",
+        "sgn": "Flightline Medium",
+        "tsn": "Medium",
+        "weight": 500,
+        "weight_name": "Medium",
+        "width_name": "Normal"
+      },
+      {
+        "location": {
+          "wt": 150
+        },
+        "name": "Thin",
+        "sgn": "Flightline Thin",
+        "tsn": "Thin",
+        "weight": 100,
+        "weight_name": "Thin",
+        "width_name": "Normal"
+      },
+      {
+        "location": {
+          "wt": 317
+        },
+        "name": "Light",
+        "sgn": "Flightline Light",
+        "tsn": "Light",
+        "weight": 300,
+        "weight_name": "Light",
+        "width_name": "Normal"
+      },
+      {
+        "location": {
+          "wt": 233
+        },
+        "name": "ExtraLight",
+        "sgn": "Flightline ExtraLight",
+        "tsn": "ExtraLight",
+        "weight": 200,
+        "weight_name": "Extra Light",
         "width_name": "Normal"
       }
     ],
@@ -75836,44 +75880,12 @@
           "tsn": "Bold 2",
           "ttStemsH": [
             {
-              "deltas": {
-                "3": 49,
-                "4": 68,
-                "5": 88,
-                "6": 110
-              },
-              "name": "Y: 100",
-              "value": 100
+              "name": "Y: 153",
+              "value": 219
             },
             {
-              "deltas": {
-                "3": 49,
-                "4": 68,
-                "5": 88,
-                "6": 102
-              },
-              "name": "Y: 108",
-              "value": 108
-            },
-            {
-              "deltas": {
-                "3": 33,
-                "4": 46,
-                "5": 59,
-                "6": 74
-              },
-              "name": "Y: 150",
-              "value": 150
-            },
-            {
-              "deltas": {
-                "3": 24,
-                "4": 34,
-                "5": 43,
-                "6": 55
-              },
-              "name": "Y: 200",
-              "value": 200
+              "name": "Y: 144",
+              "value": 213
             },
             {
               "deltas": {
@@ -75882,60 +75894,26 @@
                 "5": 43,
                 "6": 51
               },
-              "name": "Y: 217",
+              "name": "Y: 162",
               "value": 217
             },
             {
-              "deltas": {
-                "3": 24,
-                "4": 34,
-                "5": 43,
-                "6": 50
-              },
-              "name": "Y: 224",
-              "value": 224
+              "name": "Y: 135",
+              "value": 206
+            },
+            {
+              "name": "Y: 171",
+              "value": 238
             }
           ],
           "ttStemsV": [
             {
-              "deltas": {
-                "3": 49,
-                "4": 68,
-                "5": 88,
-                "6": 110
-              },
-              "name": "X: 100",
-              "value": 100
+              "name": "X: 208",
+              "value": 346
             },
             {
-              "deltas": {
-                "3": 33,
-                "4": 46,
-                "5": 59,
-                "6": 69
-              },
-              "name": "X: 160",
-              "value": 160
-            },
-            {
-              "deltas": {
-                "3": 24,
-                "4": 34,
-                "5": 43,
-                "6": 55
-              },
-              "name": "X: 200",
-              "value": 200
-            },
-            {
-              "deltas": {
-                "3": 16,
-                "4": 23,
-                "5": 29,
-                "6": 37
-              },
-              "name": "X: 300",
-              "value": 300
+              "name": "X: ecart du B",
+              "value": 236
             },
             {
               "deltas": {
@@ -75944,8 +75922,30 @@
                 "5": 29,
                 "6": 34
               },
-              "name": "X: 326",
+              "name": "X: 199",
               "value": 326
+            },
+            {
+              "deltas": {
+                "3": 16,
+                "4": 23,
+                "5": 29,
+                "6": 34
+              },
+              "name": "X: 190",
+              "value": 326
+            },
+            {
+              "name": "X: 176",
+              "value": 302
+            },
+            {
+              "name": "X: dia Fat",
+              "value": 329
+            },
+            {
+              "name": "X: dia Lite",
+              "value": 320
             }
           ],
           "ttZonesB": [
@@ -75955,16 +75955,16 @@
               "value": 25
             },
             {
-              "name": "b: 1",
+              "name": "b: -500",
               "position": -500,
               "value": 17
             }
           ],
           "ttZonesT": [
             {
-              "name": "t: 0",
-              "position": 1133,
-              "value": 0
+              "name": "t: x",
+              "position": 1100,
+              "value": 20
             },
             {
               "name": "t: 1",
@@ -76728,14 +76728,76 @@
           "sgn": "Flightline",
           "slope_name": "Plain",
           "tsn": "Thin 2",
+          "ttStemsH": [
+            {
+              "name": "Y: 153",
+              "value": 88
+            },
+            {
+              "name": "Y: 144",
+              "value": 88
+            },
+            {
+              "name": "Y: 162",
+              "value": 88
+            },
+            {
+              "name": "Y: 135",
+              "value": 89
+            },
+            {
+              "name": "Y: 171",
+              "value": 88
+            }
+          ],
+          "ttStemsV": [
+            {
+              "name": "X: 208",
+              "value": 88
+            },
+            {
+              "name": "X: ecart du B",
+              "value": 106
+            },
+            {
+              "name": "X: 199",
+              "value": 88
+            },
+            {
+              "name": "X: 190",
+              "value": 88
+            },
+            {
+              "name": "X: 176",
+              "value": 88
+            },
+            {
+              "name": "X: dia Fat",
+              "value": 89
+            },
+            {
+              "name": "X: dia Lite",
+              "value": 91
+            }
+          ],
           "ttZonesB": [
             {
               "name": "b: 0",
               "position": 0,
               "value": 64
+            },
+            {
+              "name": "b: -500",
+              "position": -500,
+              "value": 17
             }
           ],
           "ttZonesT": [
+            {
+              "name": "t: x",
+              "position": 1100,
+              "value": 20
+            },
             {
               "name": "t: 1",
               "position": 1478,
