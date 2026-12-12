@@ -68471,7 +68471,7 @@
           "capsHeight": 1500,
           "caretOffset": 18,
           "descender": -500,
-          "ffn": "Flightline Thin",
+          "ffn": "Flightline Thin Italic",
           "fontStemsH": [
             {
               "name": "H1",
@@ -69614,12 +69614,12 @@
             "superscript_y_size": 1399
           },
           "panose": "2 11 6 6 5 0 0 2 0 4",
-          "psn": "Flightline-Thin",
+          "psn": "Flightline-ThinItalic",
           "safeBottom": 712,
           "safeTop": 1934,
-          "sgn": "Flightline",
+          "sgn": "Flightline Thin",
           "slope_name": "Italic",
-          "tsn": "Thin",
+          "tsn": "Thin Italic",
           "ttStemsH": [
             {
               "name": "Y: 100",
@@ -69688,7 +69688,7 @@
           "capsHeight": 1500,
           "caretOffset": -21,
           "descender": -500,
-          "ffn": "Flightline Thin",
+          "ffn": "Flightline Bold Italic",
           "fontStemsH": [
             {
               "name": "Hstem",
@@ -72042,12 +72042,12 @@
             "superscript_y_size": 1399
           },
           "panose": "2 11 6 6 5 0 0 2 0 4",
-          "psn": "Flightline-Thin",
+          "psn": "Flightline-BoldItalic",
           "safeBottom": 712,
           "safeTop": 1934,
           "sgn": "Flightline",
           "slope_name": "Italic",
-          "tsn": "Thin",
+          "tsn": "Bold Italic",
           "ttStemsH": [
             {
               "deltas": {
@@ -72150,7 +72150,7 @@
           "ascender": 1600,
           "capsHeight": 1500,
           "descender": -500,
-          "ffn": "Flightline Italic 2",
+          "ffn": "Flightline Italic",
           "fontStemsH": [
             {
               "name": "Hstem",
@@ -73908,12 +73908,12 @@
             "superscript_y_size": 1399
           },
           "panose": "2 11 6 6 5 0 0 2 0 4",
-          "psn": "Flightline-Italic2",
+          "psn": "Flightline-Italic",
           "safeBottom": 712,
           "safeTop": 1934,
           "sgn": "Flightline",
           "slope_name": "Italic",
-          "tsn": "Italic 2",
+          "tsn": "Italic",
           "ttStemsH": [
             {
               "deltas": {

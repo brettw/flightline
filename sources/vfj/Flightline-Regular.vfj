@@ -73377,7 +73377,7 @@
           "ascender": 1600,
           "capsHeight": 1500,
           "descender": -500,
-          "ffn": "Flightline Regular 2",
+          "ffn": "Flightline Regular",
           "fontStemsH": [
             {
               "name": "Hstem",
@@ -74177,12 +74177,12 @@
             "superscript_y_size": 1399
           },
           "panose": "2 11 6 6 5 0 0 2 0 4",
-          "psn": "Flightline-Regular2",
+          "psn": "Flightline-Regular",
           "safeBottom": 712,
           "safeTop": 1934,
           "sgn": "Flightline",
           "slope_name": "Plain",
-          "tsn": "Regular 2",
+          "tsn": "Regular",
           "ttStemsH": [
             {
               "deltas": {
@@ -74346,7 +74346,7 @@
           "bold": true,
           "capsHeight": 1500,
           "descender": -500,
-          "ffn": "Flightline Bold 2",
+          "ffn": "Flightline Bold",
           "fontStemsH": [
             {
               "name": "Hstem",
@@ -75872,12 +75872,12 @@
             "superscript_y_size": 1399
           },
           "panose": "2 11 6 6 5 0 0 2 0 4",
-          "psn": "Flightline-Bold2",
+          "psn": "Flightline-Bold",
           "safeBottom": 712,
           "safeTop": 1934,
           "sgn": "Flightline",
           "slope_name": "Plain",
-          "tsn": "Bold 2",
+          "tsn": "Bold",
           "ttStemsH": [
             {
               "name": "Y: 153",
@@ -75986,7 +75986,7 @@
           "ascender": 1600,
           "capsHeight": 1500,
           "descender": -500,
-          "ffn": "Flightline Thin 2",
+          "ffn": "Flightline Thin",
           "fontStemsH": [
             {
               "name": "Hstem",
@@ -76722,12 +76722,12 @@
             "superscript_y_size": 1399
           },
           "panose": "2 11 6 6 5 0 0 2 0 4",
-          "psn": "Flightline-Thin2",
+          "psn": "Flightline-Thin",
           "safeBottom": 712,
           "safeTop": 1934,
-          "sgn": "Flightline",
+          "sgn": "Flightline Thin",
           "slope_name": "Plain",
-          "tsn": "Thin 2",
+          "tsn": "Thin",
           "ttStemsH": [
             {
               "name": "Y: 153",
