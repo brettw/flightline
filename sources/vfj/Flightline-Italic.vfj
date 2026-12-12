@@ -11089,7 +11089,6 @@
           {
             "advanceHeight": 1600,
             "advanceWidth": 700,
-            "color": "#bac000",
             "name": "Italic"
           }
         ],
@@ -11838,33 +11837,33 @@
                   "contours": [
                     {
                       "nodes": [
-                        "1361 1500.5",
-                        "879.975 802.5",
-                        "1240.92 802.5",
-                        "1225.41 714.5",
-                        "819.33 714.5",
-                        "769.712 642.5",
-                        "745.026 502.5",
-                        "1188.03 502.5",
-                        "1172.51 414.5",
-                        "729.509 414.5",
-                        "656.333 -0.5",
-                        "568.333 -0.5",
-                        "641.509 414.5",
-                        "172.509 414.5",
-                        "188.026 502.5",
-                        "657.026 502.5",
-                        "681.535 641.5",
-                        "657.021 714.5",
-                        "225.407 714.5",
-                        "240.924 802.5",
-                        "627.469 802.5",
-                        "391.058 1506.5",
-                        "483.821 1516.5",
-                        "724.866 796.5",
-                        "753.769 648.5",
-                        "780.694 761.5",
-                        "1287 1500.5"
+                        "391.725 1507",
+                        "479.488 1517",
+                        "720.533 797",
+                        "743 712",
+                        "778.533 797",
+                        "1260.67 1501",
+                        "1361.67 1501",
+                        "880.591 803",
+                        "1241.59 803",
+                        "1226.07 715",
+                        "820.074 715",
+                        "770.378 643",
+                        "745.692 503",
+                        "1188.69 503",
+                        "1173.18 415",
+                        "730.176 415",
+                        "657 0",
+                        "569 0",
+                        "642.176 415",
+                        "173.176 415",
+                        "188.692 503",
+                        "657.692 503",
+                        "682.202 642",
+                        "658.074 715",
+                        "226.074 715",
+                        "241.591 803",
+                        "628.591 803"
                       ]
                     }
                   ]
@@ -12764,7 +12763,6 @@
           {
             "advanceHeight": 1600,
             "advanceWidth": 0,
-            "color": "#bac000",
             "name": "Italic"
           }
         ],
@@ -33090,7 +33088,6 @@
           {
             "advanceHeight": 1600,
             "advanceWidth": 1200,
-            "color": "#bac000",
             "elements": [
               {
                 "elementData": {
@@ -33123,7 +33120,6 @@
           {
             "advanceHeight": 1600,
             "advanceWidth": 900,
-            "color": "#bac000",
             "elements": [
               {
                 "elementData": {
@@ -38829,7 +38825,6 @@
           {
             "advanceHeight": 1600,
             "advanceWidth": 900,
-            "color": "#bac000",
             "elements": [
               {
                 "elementData": {
@@ -39824,7 +39819,6 @@
           {
             "advanceHeight": 1600,
             "advanceWidth": 1100,
-            "color": "#bac000",
             "elements": [
               {
                 "elementData": {
@@ -45631,7 +45625,6 @@
           {
             "advanceHeight": 1600,
             "advanceWidth": 1500,
-            "color": "#bac000",
             "elements": [
               {
                 "elementData": {
@@ -45668,7 +45661,6 @@
           {
             "advanceHeight": 1600,
             "advanceWidth": 1000,
-            "color": "#bac000",
             "elements": [
               {
                 "elementData": {
@@ -45705,7 +45697,6 @@
           {
             "advanceHeight": 1600,
             "advanceWidth": 1500,
-            "color": "#bac000",
             "elements": [
               {
                 "elementData": {
@@ -45742,7 +45733,6 @@
           {
             "advanceHeight": 1600,
             "advanceWidth": 1000,
-            "color": "#bac000",
             "elements": [
               {
                 "elementData": {
@@ -45779,7 +45769,6 @@
           {
             "advanceHeight": 1600,
             "advanceWidth": 1800,
-            "color": "#bac000",
             "elements": [
               {
                 "elementData": {
@@ -45825,7 +45814,6 @@
           {
             "advanceHeight": 1600,
             "advanceWidth": 1000,
-            "color": "#bac000",
             "elements": [
               {
                 "elementData": {
@@ -45871,7 +45859,6 @@
           {
             "advanceHeight": 1600,
             "advanceWidth": 1200,
-            "color": "#bac000",
             "elements": [
               {
                 "elementData": {
@@ -45908,7 +45895,6 @@
           {
             "advanceHeight": 1600,
             "advanceWidth": 1200,
-            "color": "#bac000",
             "elements": [
               {
                 "elementData": {
@@ -45945,7 +45931,6 @@
           {
             "advanceHeight": 1600,
             "advanceWidth": 1200,
-            "color": "#bac000",
             "elements": [
               {
                 "elementData": {
@@ -45982,7 +45967,6 @@
           {
             "advanceHeight": 1600,
             "advanceWidth": 1200,
-            "color": "#bac000",
             "elements": [
               {
                 "elementData": {
@@ -46019,7 +46003,6 @@
           {
             "advanceHeight": 1600,
             "advanceWidth": 1400,
-            "color": "#bac000",
             "elements": [
               {
                 "elementData": {
@@ -46184,7 +46167,6 @@
           {
             "advanceHeight": 1600,
             "advanceWidth": 1100,
-            "color": "#bac000",
             "elements": [
               {
                 "elementData": {
@@ -46223,7 +46205,6 @@
           {
             "advanceHeight": 1600,
             "advanceWidth": 1100,
-            "color": "#bac000",
             "elements": [
               {
                 "elementData": {
@@ -46262,7 +46243,6 @@
           {
             "advanceHeight": 1600,
             "advanceWidth": 1600,
-            "color": "#bac000",
             "elements": [
               {
                 "elementData": {
@@ -46415,7 +46395,6 @@
           {
             "advanceHeight": 1600,
             "advanceWidth": 1600,
-            "color": "#bac000",
             "elements": [
               {
                 "elementData": {
@@ -46584,7 +46563,6 @@
           {
             "advanceHeight": 1600,
             "advanceWidth": 1600,
-            "color": "#bac000",
             "elements": [
               {
                 "elementData": {
@@ -46753,7 +46731,6 @@
           {
             "advanceHeight": 1600,
             "advanceWidth": 1900,
-            "color": "#bac000",
             "elements": [
               {
                 "elementData": {
@@ -47111,7 +47088,6 @@
           {
             "advanceHeight": 1600,
             "advanceWidth": 1300,
-            "color": "#bac000",
             "elements": [
               {
                 "elementData": {
@@ -47155,7 +47131,6 @@
           {
             "advanceHeight": 1600,
             "advanceWidth": 1300,
-            "color": "#bac000",
             "elements": [
               {
                 "elementData": {
@@ -47324,7 +47299,6 @@
           {
             "advanceHeight": 1600,
             "advanceWidth": 1000,
-            "color": "#bac000",
             "elements": [
               {
                 "elementData": {
@@ -47377,7 +47351,6 @@
           {
             "advanceHeight": 1600,
             "advanceWidth": 1000,
-            "color": "#bac000",
             "elements": [
               {
                 "elementData": {
@@ -47430,7 +47403,6 @@
           {
             "advanceHeight": 1600,
             "advanceWidth": 1600,
-            "color": "#bac000",
             "elements": [
               {
                 "elementData": {
@@ -47483,7 +47455,6 @@
           {
             "advanceHeight": 1600,
             "advanceWidth": 1000,
-            "color": "#bac000",
             "elements": [
               {
                 "elementData": {
@@ -47536,7 +47507,6 @@
           {
             "advanceHeight": 1600,
             "advanceWidth": 1600,
-            "color": "#bac000",
             "elements": [
               {
                 "elementData": {
@@ -47589,7 +47559,6 @@
           {
             "advanceHeight": 1600,
             "advanceWidth": 1000,
-            "color": "#bac000",
             "elements": [
               {
                 "elementData": {
@@ -47982,7 +47951,6 @@
           {
             "advanceHeight": 1600,
             "advanceWidth": 1400,
-            "color": "#bac000",
             "elements": [
               {
                 "elementData": {
@@ -48024,7 +47992,6 @@
           {
             "advanceHeight": 1600,
             "advanceWidth": 1200,
-            "color": "#bac000",
             "elements": [
               {
                 "elementData": {
@@ -48073,7 +48040,6 @@
           {
             "advanceHeight": 1600,
             "advanceWidth": 1200,
-            "color": "#bac000",
             "elements": [
               {
                 "elementData": {
@@ -48661,7 +48627,6 @@
           {
             "advanceHeight": 1600,
             "advanceWidth": 1500,
-            "color": "#bac000",
             "elements": [
               {
                 "elementData": {
@@ -48704,7 +48669,6 @@
           {
             "advanceHeight": 1600,
             "advanceWidth": 1500,
-            "color": "#bac000",
             "elements": [
               {
                 "elementData": {
@@ -48755,7 +48719,6 @@
           {
             "advanceHeight": 1600,
             "advanceWidth": 1500,
-            "color": "#bac000",
             "elements": [
               {
                 "elementData": {
@@ -48798,7 +48761,6 @@
           {
             "advanceHeight": 1600,
             "advanceWidth": 1500,
-            "color": "#bac000",
             "elements": [
               {
                 "elementData": {
@@ -49158,7 +49120,6 @@
           {
             "advanceHeight": 1600,
             "advanceWidth": 1600,
-            "color": "#bac000",
             "elements": [
               {
                 "elementData": {
@@ -49195,7 +49156,6 @@
           {
             "advanceHeight": 1600,
             "advanceWidth": 1300,
-            "color": "#bac000",
             "elements": [
               {
                 "elementData": {
@@ -49255,7 +49215,6 @@
           {
             "advanceHeight": 1600,
             "advanceWidth": 1700,
-            "color": "#bac000",
             "elements": [
               {
                 "elementData": {
@@ -49328,7 +49287,6 @@
           {
             "advanceHeight": 1600,
             "advanceWidth": 1400,
-            "color": "#bac000",
             "elements": [
               {
                 "elementData": {
@@ -49369,7 +49327,6 @@
           {
             "advanceHeight": 1600,
             "advanceWidth": 1000,
-            "color": "#bac000",
             "elements": [
               {
                 "elementData": {
@@ -49589,7 +49546,6 @@
           {
             "advanceHeight": 1600,
             "advanceWidth": 1500,
-            "color": "#bac000",
             "elements": [
               {
                 "elementData": {
@@ -49631,7 +49587,6 @@
           {
             "advanceHeight": 1600,
             "advanceWidth": 1500,
-            "color": "#bac000",
             "elements": [
               {
                 "elementData": {
@@ -49673,7 +49628,6 @@
           {
             "advanceHeight": 1600,
             "advanceWidth": 1200,
-            "color": "#bac000",
             "elements": [
               {
                 "elementData": {
@@ -49719,7 +49673,6 @@
           {
             "advanceHeight": 1600,
             "advanceWidth": 1100,
-            "color": "#bac000",
             "elements": [
               {
                 "elementData": {
@@ -51150,7 +51103,6 @@
           {
             "advanceHeight": 1600,
             "advanceWidth": 1500,
-            "color": "#bac000",
             "elements": [
               {
                 "elementData": {
@@ -51190,7 +51142,6 @@
           {
             "advanceHeight": 1600,
             "advanceWidth": 1500,
-            "color": "#bac000",
             "elements": [
               {
                 "elementData": {
@@ -51230,7 +51181,6 @@
           {
             "advanceHeight": 1600,
             "advanceWidth": 1498,
-            "color": "#bac000",
             "elements": [
               {
                 "elementData": {
@@ -51280,7 +51230,6 @@
           {
             "advanceHeight": 1600,
             "advanceWidth": 1500,
-            "color": "#bac000",
             "elements": [
               {
                 "elementData": {
@@ -52454,7 +52403,6 @@
           {
             "advanceHeight": 1600,
             "advanceWidth": 1600,
-            "color": "#bac000",
             "elements": [
               {
                 "elementData": {
@@ -52533,7 +52481,6 @@
           {
             "advanceHeight": 1600,
             "advanceWidth": 800,
-            "color": "#bac000",
             "elements": [
               {
                 "elementData": {
@@ -52563,7 +52510,6 @@
           {
             "advanceHeight": 1600,
             "advanceWidth": 800,
-            "color": "#bac000",
             "elements": [
               {
                 "elementData": {
@@ -52593,7 +52539,6 @@
           {
             "advanceHeight": 1600,
             "advanceWidth": 800,
-            "color": "#bac000",
             "elements": [
               {
                 "elementData": {
@@ -52623,7 +52568,6 @@
           {
             "advanceHeight": 1600,
             "advanceWidth": 800,
-            "color": "#bac000",
             "elements": [
               {
                 "elementData": {
@@ -52653,7 +52597,6 @@
           {
             "advanceHeight": 1600,
             "advanceWidth": 1000,
-            "color": "#bac000",
             "elements": [
               {
                 "elementData": {
@@ -52683,7 +52626,6 @@
           {
             "advanceHeight": 1600,
             "advanceWidth": 1000,
-            "color": "#bac000",
             "elements": [
               {
                 "elementData": {
@@ -52713,7 +52655,6 @@
           {
             "advanceHeight": 1600,
             "advanceWidth": 1000,
-            "color": "#bac000",
             "elements": [
               {
                 "elementData": {
@@ -52743,7 +52684,6 @@
           {
             "advanceHeight": 1600,
             "advanceWidth": 1000,
-            "color": "#bac000",
             "elements": [
               {
                 "elementData": {
@@ -53132,7 +53072,6 @@
           {
             "advanceHeight": 1600,
             "advanceWidth": 1300,
-            "color": "#bac000",
             "elements": [
               {
                 "elementData": {
@@ -53159,7 +53098,6 @@
           {
             "advanceHeight": 1600,
             "advanceWidth": 1300,
-            "color": "#bac000",
             "elements": [
               {
                 "elementData": {
@@ -53362,7 +53300,6 @@
           {
             "advanceHeight": 1600,
             "advanceWidth": 1000,
-            "color": "#bac000",
             "elements": [
               {
                 "elementData": {
@@ -53421,7 +53358,6 @@
           {
             "advanceHeight": 1600,
             "advanceWidth": 1000,
-            "color": "#bac000",
             "elements": [
               {
                 "elementData": {
@@ -53493,7 +53429,6 @@
           {
             "advanceHeight": 1600,
             "advanceWidth": 1000,
-            "color": "#bac000",
             "elements": [
               {
                 "elementData": {
@@ -53526,7 +53461,6 @@
           {
             "advanceHeight": 1600,
             "advanceWidth": 1000,
-            "color": "#bac000",
             "elements": [
               {
                 "elementData": {
@@ -53569,7 +53503,6 @@
           {
             "advanceHeight": 1600,
             "advanceWidth": 1000,
-            "color": "#bac000",
             "elements": [
               {
                 "elementData": {
@@ -53612,7 +53545,6 @@
           {
             "advanceHeight": 1600,
             "advanceWidth": 1000,
-            "color": "#bac000",
             "elements": [
               {
                 "elementData": {
@@ -53655,7 +53587,6 @@
           {
             "advanceHeight": 1600,
             "advanceWidth": 1000,
-            "color": "#bac000",
             "elements": [
               {
                 "elementData": {
@@ -53949,7 +53880,6 @@
           {
             "advanceHeight": 1600,
             "advanceWidth": 1800,
-            "color": "#bac000",
             "elements": [
               {
                 "elementData": {
@@ -54016,7 +53946,6 @@
           {
             "advanceHeight": 1600,
             "advanceWidth": 1300,
-            "color": "#bac000",
             "elements": [
               {
                 "elementData": {
@@ -54380,7 +54309,6 @@
           {
             "advanceHeight": 1600,
             "advanceWidth": 1700,
-            "color": "#bac000",
             "elements": [
               {
                 "elementData": {
@@ -54568,7 +54496,6 @@
           {
             "advanceHeight": 1600,
             "advanceWidth": 1100,
-            "color": "#bac000",
             "elements": [
               {
                 "elementData": {
@@ -54604,7 +54531,6 @@
           {
             "advanceHeight": 1600,
             "advanceWidth": 1100,
-            "color": "#bac000",
             "elements": [
               {
                 "elementData": {
@@ -54657,7 +54583,6 @@
           {
             "advanceHeight": 1600,
             "advanceWidth": 1100,
-            "color": "#bac000",
             "elements": [
               {
                 "elementData": {
@@ -54947,7 +54872,6 @@
           {
             "advanceHeight": 1600,
             "advanceWidth": 1300,
-            "color": "#bac000",
             "elements": [
               {
                 "elementData": {
@@ -55318,7 +55242,6 @@
           {
             "advanceHeight": 1600,
             "advanceWidth": 1300,
-            "color": "#bac000",
             "elements": [
               {
                 "elementData": {
@@ -55359,7 +55282,6 @@
           {
             "advanceHeight": 1600,
             "advanceWidth": 1400,
-            "color": "#bac000",
             "elements": [
               {
                 "elementData": {
@@ -55407,7 +55329,6 @@
           {
             "advanceHeight": 1600,
             "advanceWidth": 1400,
-            "color": "#bac000",
             "elements": [
               {
                 "elementData": {
@@ -55471,7 +55392,6 @@
           {
             "advanceHeight": 1600,
             "advanceWidth": 1200,
-            "color": "#bac000",
             "elements": [
               {
                 "elementData": {
@@ -55515,7 +55435,6 @@
           {
             "advanceHeight": 1600,
             "advanceWidth": 1400,
-            "color": "#bac000",
             "elements": [
               {
                 "elementData": {
@@ -55570,7 +55489,6 @@
           {
             "advanceHeight": 1600,
             "advanceWidth": 1000,
-            "color": "#bac000",
             "elements": [
               {
                 "elementData": {
@@ -55630,7 +55548,6 @@
           {
             "advanceHeight": 1600,
             "advanceWidth": 1000,
-            "color": "#bac000",
             "elements": [
               {
                 "elementData": {
@@ -55673,7 +55590,6 @@
           {
             "advanceHeight": 1600,
             "advanceWidth": 1900,
-            "color": "#bac000",
             "elements": [
               {
                 "elementData": {
@@ -55735,7 +55651,6 @@
           {
             "advanceHeight": 1600,
             "advanceWidth": 1000,
-            "color": "#bac000",
             "elements": [
               {
                 "elementData": {
@@ -55771,7 +55686,6 @@
           {
             "advanceHeight": 1600,
             "advanceWidth": 1800,
-            "color": "#bac000",
             "elements": [
               {
                 "elementData": {
@@ -55824,7 +55738,6 @@
           {
             "advanceHeight": 1600,
             "advanceWidth": 1400,
-            "color": "#bac000",
             "elements": [
               {
                 "elementData": {
@@ -55892,7 +55805,6 @@
           {
             "advanceHeight": 1600,
             "advanceWidth": 1100,
-            "color": "#bac000",
             "elements": [
               {
                 "elementData": {
@@ -59192,7 +59104,6 @@
           {
             "advanceHeight": 1600,
             "advanceWidth": 1900,
-            "color": "#bac000",
             "elements": [
               {
                 "elementData": {
@@ -60645,7 +60556,6 @@
           {
             "advanceHeight": 1600,
             "advanceWidth": 2600,
-            "color": "#bac000",
             "elements": [
               {
                 "elementData": {
@@ -60690,7 +60600,6 @@
           {
             "advanceHeight": 1600,
             "advanceWidth": 2600,
-            "color": "#bac000",
             "elements": [
               {
                 "elementData": {
@@ -61049,7 +60958,6 @@
           {
             "advanceHeight": 1600,
             "advanceWidth": 2000,
-            "color": "#bac000",
             "elements": [
               {
                 "elementData": {
@@ -61126,7 +61034,6 @@
           {
             "advanceHeight": 1600,
             "advanceWidth": 2000,
-            "color": "#bac000",
             "elements": [
               {
                 "elementData": {
@@ -61344,7 +61251,6 @@
           {
             "advanceHeight": 1600,
             "advanceWidth": 2100,
-            "color": "#bac000",
             "elements": [
               {
                 "elementData": {
@@ -61464,7 +61370,6 @@
           {
             "advanceHeight": 1600,
             "advanceWidth": 1900,
-            "color": "#bac000",
             "elements": [
               {
                 "elementData": {
@@ -61588,7 +61493,6 @@
           {
             "advanceHeight": 1600,
             "advanceWidth": 1300,
-            "color": "#bac000",
             "elements": [
               {
                 "elementData": {
@@ -61635,7 +61539,6 @@
           {
             "advanceHeight": 1600,
             "advanceWidth": 1800,
-            "color": "#bac000",
             "elements": [
               {
                 "elementData": {
@@ -61718,7 +61621,6 @@
           {
             "advanceHeight": 1600,
             "advanceWidth": 1800,
-            "color": "#bac000",
             "elements": [
               {
                 "elementData": {
@@ -61814,7 +61716,6 @@
           {
             "advanceHeight": 1600,
             "advanceWidth": 1800,
-            "color": "#bac000",
             "elements": [
               {
                 "elementData": {
@@ -61922,7 +61823,6 @@
           {
             "advanceHeight": 1600,
             "advanceWidth": 1800,
-            "color": "#bac000",
             "elements": [
               {
                 "elementData": {
@@ -62002,7 +61902,6 @@
           {
             "advanceHeight": 1600,
             "advanceWidth": 1800,
-            "color": "#bac000",
             "elements": [
               {
                 "elementData": {
@@ -62093,7 +61992,6 @@
           {
             "advanceHeight": 1600,
             "advanceWidth": 2000,
-            "color": "#bac000",
             "elements": [
               {
                 "elementData": {
@@ -62167,7 +62065,6 @@
           {
             "advanceHeight": 1600,
             "advanceWidth": 1800,
-            "color": "#bac000",
             "elements": [
               {
                 "elementData": {
@@ -62205,7 +62102,6 @@
           {
             "advanceHeight": 1600,
             "advanceWidth": 1100,
-            "color": "#bac000",
             "elements": [
               {
                 "elementData": {
@@ -63572,7 +63468,6 @@
           {
             "advanceHeight": 1600,
             "advanceWidth": 2100,
-            "color": "#bac000",
             "elements": [
               {
                 "elementData": {
@@ -63655,7 +63550,6 @@
           {
             "advanceHeight": 1600,
             "advanceWidth": 2100,
-            "color": "#bac000",
             "elements": [
               {
                 "elementData": {
@@ -63926,7 +63820,6 @@
           {
             "advanceHeight": 1600,
             "advanceWidth": 2000,
-            "color": "#bac000",
             "elements": [
               {
                 "elementData": {
@@ -64505,7 +64398,6 @@
           {
             "advanceHeight": 1600,
             "advanceWidth": 2300,
-            "color": "#bac000",
             "elements": [
               {
                 "elementData": {
@@ -65205,7 +65097,6 @@
           {
             "advanceHeight": 1600,
             "advanceWidth": 1800,
-            "color": "#bac000",
             "elements": [
               {
                 "elementData": {
@@ -65330,7 +65221,6 @@
           {
             "advanceHeight": 1600,
             "advanceWidth": 1900,
-            "color": "#bac000",
             "elements": [
               {
                 "elementData": {
@@ -65742,7 +65632,6 @@
           {
             "advanceHeight": 1600,
             "advanceWidth": 1500,
-            "color": "#bac000",
             "elements": [
               {
                 "elementData": {
@@ -65787,7 +65676,6 @@
           {
             "advanceHeight": 1600,
             "advanceWidth": 1200,
-            "color": "#bac000",
             "elements": [
               {
                 "elementData": {
@@ -65845,7 +65733,6 @@
           {
             "advanceHeight": 1600,
             "advanceWidth": 1700,
-            "color": "#bac000",
             "elements": [
               {
                 "elementData": {
@@ -65934,7 +65821,6 @@
           {
             "advanceHeight": 1600,
             "advanceWidth": 1800,
-            "color": "#bac000",
             "elements": [
               {
                 "elementData": {
@@ -66007,7 +65893,6 @@
           {
             "advanceHeight": 1600,
             "advanceWidth": 1800,
-            "color": "#bac000",
             "elements": [
               {
                 "elementData": {
@@ -66075,7 +65960,6 @@
           {
             "advanceHeight": 1600,
             "advanceWidth": 1800,
-            "color": "#bac000",
             "elements": [
               {
                 "elementData": {
@@ -66143,7 +66027,6 @@
           {
             "advanceHeight": 1600,
             "advanceWidth": 1800,
-            "color": "#bac000",
             "elements": [
               {
                 "elementData": {
@@ -66219,7 +66102,6 @@
           {
             "advanceHeight": 1600,
             "advanceWidth": 1800,
-            "color": "#bac000",
             "elements": [
               {
                 "elementData": {
@@ -66287,7 +66169,6 @@
           {
             "advanceHeight": 1600,
             "advanceWidth": 1800,
-            "color": "#bac000",
             "elements": [
               {
                 "elementData": {
@@ -66364,7 +66245,6 @@
           {
             "advanceHeight": 1600,
             "advanceWidth": 1800,
-            "color": "#bac000",
             "elements": [
               {
                 "elementData": {
@@ -66441,7 +66321,6 @@
           {
             "advanceHeight": 1600,
             "advanceWidth": 1800,
-            "color": "#bac000",
             "elements": [
               {
                 "elementData": {
@@ -66513,7 +66392,6 @@
           {
             "advanceHeight": 1600,
             "advanceWidth": 1800,
-            "color": "#bac000",
             "elements": [
               {
                 "elementData": {
@@ -66585,7 +66463,6 @@
           {
             "advanceHeight": 1600,
             "advanceWidth": 1800,
-            "color": "#bac000",
             "elements": [
               {
                 "elementData": {
@@ -66658,7 +66535,6 @@
           {
             "advanceHeight": 1600,
             "advanceWidth": 1800,
-            "color": "#bac000",
             "elements": [
               {
                 "elementData": {
@@ -66731,7 +66607,6 @@
           {
             "advanceHeight": 1600,
             "advanceWidth": 1800,
-            "color": "#bac000",
             "elements": [
               {
                 "elementData": {
@@ -66820,7 +66695,6 @@
           {
             "advanceHeight": 1600,
             "advanceWidth": 1500,
-            "color": "#bac000",
             "elements": [
               {
                 "elementData": {
@@ -66891,7 +66765,6 @@
           {
             "advanceHeight": 1600,
             "advanceWidth": 1500,
-            "color": "#bac000",
             "elements": [
               {
                 "elementData": {
@@ -66954,7 +66827,6 @@
           {
             "advanceHeight": 1600,
             "advanceWidth": 1400,
-            "color": "#bac000",
             "elements": [
               {
                 "elementData": {
@@ -67006,7 +66878,6 @@
           {
             "advanceHeight": 1600,
             "advanceWidth": 1400,
-            "color": "#bac000",
             "elements": [
               {
                 "elementData": {
@@ -67070,7 +66941,6 @@
           {
             "advanceHeight": 1600,
             "advanceWidth": 1400,
-            "color": "#bac000",
             "elements": [
               {
                 "elementData": {
@@ -67158,7 +67028,6 @@
           {
             "advanceHeight": 1600,
             "advanceWidth": 1500,
-            "color": "#bac000",
             "elements": [
               {
                 "elementData": {
@@ -67243,7 +67112,6 @@
           {
             "advanceHeight": 1600,
             "advanceWidth": 1700,
-            "color": "#bac000",
             "elements": [
               {
                 "elementData": {
@@ -67294,7 +67162,6 @@
           {
             "advanceHeight": 1600,
             "advanceWidth": 1900,
-            "color": "#bac000",
             "elements": [
               {
                 "elementData": {
@@ -67345,7 +67212,6 @@
           {
             "advanceHeight": 1600,
             "advanceWidth": 1500,
-            "color": "#bac000",
             "elements": [
               {
                 "elementData": {
@@ -67406,7 +67272,6 @@
           {
             "advanceHeight": 1600,
             "advanceWidth": 1500,
-            "color": "#bac000",
             "elements": [
               {
                 "elementData": {
@@ -67467,7 +67332,6 @@
           {
             "advanceHeight": 1600,
             "advanceWidth": 1600,
-            "color": "#bac000",
             "elements": [
               {
                 "elementData": {
@@ -67529,7 +67393,6 @@
           {
             "advanceHeight": 1600,
             "advanceWidth": 1600,
-            "color": "#bac000",
             "elements": [
               {
                 "elementData": {
@@ -67579,7 +67442,6 @@
           {
             "advanceHeight": 1600,
             "advanceWidth": 1400,
-            "color": "#bac000",
             "elements": [
               {
                 "elementData": {
@@ -67630,7 +67492,6 @@
           {
             "advanceHeight": 1600,
             "advanceWidth": 1400,
-            "color": "#bac000",
             "elements": [
               {
                 "elementData": {
@@ -67811,7 +67672,6 @@
           {
             "advanceHeight": 1600,
             "advanceWidth": 1800,
-            "color": "#bac000",
             "elements": [
               {
                 "elementData": {
@@ -67883,7 +67743,6 @@
           {
             "advanceHeight": 1600,
             "advanceWidth": 1800,
-            "color": "#bac000",
             "elements": [
               {
                 "elementData": {
@@ -68181,7 +68040,6 @@
           {
             "advanceHeight": 1600,
             "advanceWidth": 1600,
-            "color": "#bac000",
             "elements": [
               {
                 "elementData": {
@@ -68245,7 +68103,6 @@
           {
             "advanceHeight": 1600,
             "advanceWidth": 1800,
-            "color": "#bac000",
             "elements": [
               {
                 "elementData": {
@@ -68294,7 +68151,6 @@
           {
             "advanceHeight": 1600,
             "advanceWidth": 1800,
-            "color": "#bac000",
             "elements": [
               {
                 "elementData": {
@@ -68343,7 +68199,6 @@
           {
             "advanceHeight": 1600,
             "advanceWidth": 0,
-            "color": "#bac000",
             "name": "Italic"
           }
         ],
