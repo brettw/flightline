@@ -11060,14 +11060,14 @@
                   "contours": [
                     {
                       "nodes": [
-                        "1391.17 754.333",
-                        "1327.33 579.333  1128 415  1042.67 440.333",
-                        "945.486 461.398  759.169 725.362  567.333 676.833",
-                        "478 646.833  405 584.333  359 499.667",
-                        "339.667 519.833",
-                        "398.167 671.833  577.833 791.833  659.5 780",
-                        "806.833 756  966.333 482.833  1135.83 543.5",
-                        "1235.17 585.333  1295.33 654.167  1355.67 770.333"
+                        "1442 776.351",
+                        "1398.05 613.203  1200.89 438.351  1049.91 438.351 s",
+                        "845.346 438.351  811.859 733.351  670.927 733.351 s",
+                        "564.42 733.351  401.487 594.122  363.402 464.351",
+                        "277.337 483.351",
+                        "321.283 646.499  518.442 821.351  669.428 821.351 s",
+                        "873.991 821.351  907.478 526.351  1048.41 526.351 s",
+                        "1154.92 526.351  1317.85 665.58  1355.93 795.351"
                       ]
                     }
                   ]
@@ -31967,7 +31967,8 @@
               {
                 "elementData": {
                   "component": {
-                    "glyphName": "quotesinglbase"
+                    "glyphName": "quotesinglbase",
+                    "layerName": "BoldItalic"
                   }
                 },
                 "transform": {
@@ -32108,7 +32109,8 @@
               {
                 "elementData": {
                   "component": {
-                    "glyphName": "quotesinglbase"
+                    "glyphName": "quotesinglbase",
+                    "layerName": "BoldItalic"
                   }
                 },
                 "transform": {
@@ -32660,14 +32662,16 @@
               {
                 "elementData": {
                   "component": {
-                    "glyphName": "quoteright"
+                    "glyphName": "quoteright",
+                    "layerName": "BoldItalic"
                   }
                 }
               },
               {
                 "elementData": {
                   "component": {
-                    "glyphName": "quoteright"
+                    "glyphName": "quoteright",
+                    "layerName": "BoldItalic"
                   }
                 },
                 "transform": {
