@@ -15083,7 +15083,14 @@
                         "200 1055 {n:'.av02'}",
                         "390 1075 {n:'.av01'}"
                       ]
-                    },
+                    }
+                  ],
+                  "id": "elementdata.6"
+                }
+              },
+              {
+                "elementData": {
+                  "contours": [
                     {
                       "nodes": [
                         "194 1500 {n:'.sh01'}",
@@ -15149,7 +15156,13 @@
                         "126 1049",
                         "442 1081"
                       ]
-                    },
+                    }
+                  ]
+                }
+              },
+              {
+                "elementData": {
+                  "contours": [
                     {
                       "nodes": [
                         "120 1500",
@@ -15181,7 +15194,15 @@
                         "261 1060 {n:'.av02'}",
                         "349 1070 {n:'.av01'}"
                       ]
-                    },
+                    }
+                  ],
+                  "id": "elementdata.8"
+                },
+                "id": "element.44"
+              },
+              {
+                "elementData": {
+                  "contours": [
                     {
                       "id": "contour.57",
                       "nodes": [
@@ -15193,7 +15214,7 @@
                     }
                   ]
                 },
-                "id": "element.44"
+                "id": "element.86"
               }
             ],
             "flags": 0,
@@ -15203,7 +15224,7 @@
                 "node0": {
                   "nodeNode": {
                     "contour": "contour.57",
-                    "element": "element.44",
+                    "element": "element.86",
                     "index": 2,
                     "point": "349 1327"
                   }
@@ -15211,7 +15232,7 @@
                 "nodeThickness": {
                   "nodeNode": {
                     "contour": "contour.57",
-                    "element": "element.44",
+                    "element": "element.86",
                     "index": 1,
                     "point": "349 1501"
                   }
@@ -15260,6 +15281,61 @@
         ],
         "name": "i",
         "unicode": "0069"
+      },
+      {
+        "layers": [
+          {
+            "advanceHeight": 1600,
+            "advanceWidth": 600,
+            "color": "#00cce5",
+            "elements": [
+              {
+                "elementData": "elementdata.6"
+              }
+            ],
+            "name": "Regular"
+          },
+          {
+            "advanceHeight": 1600,
+            "advanceWidth": 600,
+            "color": "#bac000",
+            "elements": [
+              {
+                "elementData": {
+                  "contours": [
+                    {
+                      "nodes": [
+                        "447 0",
+                        "121 0",
+                        "121 1052",
+                        "447 1084"
+                      ]
+                    }
+                  ]
+                }
+              }
+            ],
+            "flags": 0,
+            "name": "Bold"
+          },
+          {
+            "advanceHeight": 1600,
+            "advanceWidth": 600,
+            "color": "#3989c2",
+            "elements": [
+              {
+                "elementData": "elementdata.8"
+              }
+            ],
+            "flags": 0,
+            "lib": {
+              "com.fontlab.caretAnchors": true
+            },
+            "name": "Thin"
+          }
+        ],
+        "name": "dotlessi",
+        "unicode": "0131"
       },
       {
         "layers": [
@@ -25043,36 +25119,20 @@
             "color": "#00cce5",
             "elements": [
               {
-                "elementData": {
-                  "contours": [
-                    {
-                      "nodes": [
-                        "828 0",
-                        "828 0  911 -91  911 -198 s",
-                        "911 -315  805 -407  687 -407 s",
-                        "556 -407  426 -318  426 -318",
-                        "497 -218",
-                        "497 -218  587 -279  663 -279 s",
-                        "712 -279  758 -244  758 -189 s",
-                        "758 -101  652 0  652 0"
-                      ]
-                    },
-                    {
-                      "nodes": [
-                        "1133 1375 {n:'.fh02'}",
-                        "1043 1268 {n:'.fh03'}",
-                        "979 1311  881 1348  757 1348 s {n:'.sv01'}",
-                        "433 1348  308 1085  308 773 s {n:'.dh02'}",
-                        "308 498  437 153  744 153 s {n:'.sv02'}",
-                        "863 153  936 172  1039 230 {n:'.fh04'}",
-                        "1116 104 {n:'.fh01'}",
-                        "1007 16  875 -17  718 -17 s {n:'.ab01'}",
-                        "333 -17  99 339  99 770 s {n:'.dh01'}",
-                        "99 1173  301 1517  741 1517 s {n:'.at01'}",
-                        "894 1517  1037 1467 c"
-                      ]
-                    }
-                  ]
+                "component": {
+                  "glyphName": "C"
+                },
+                "transform": {
+                  "xOffset": 10
+                }
+              },
+              {
+                "component": {
+                  "glyphName": "cedilla"
+                },
+                "nonSpacing": true,
+                "transform": {
+                  "xOffset": 304
                 }
               }
             ],
@@ -25084,36 +25144,20 @@
             "color": "#bac000",
             "elements": [
               {
-                "elementData": {
-                  "contours": [
-                    {
-                      "nodes": [
-                        "866 0",
-                        "919 -39  965 -104  965 -171 s",
-                        "965 -303  829 -407  677 -407 s",
-                        "566 -407  441 -350  348 -290",
-                        "463 -131",
-                        "506 -157  586 -200  634 -200 s",
-                        "665 -200  698 -184  698 -147 s",
-                        "698 -90  622 -16  604 0"
-                      ]
-                    },
-                    {
-                      "nodes": [
-                        "1171 1344",
-                        "1023 1170",
-                        "935 1228  826 1280  735 1280 s",
-                        "483 1280  384 1048  384 772 s",
-                        "384 528  483 221  722 221 s",
-                        "813 221  891 248  1035 328",
-                        "1154 133",
-                        "1019 25  871 -17  698 -17 s",
-                        "285 -17  34 340  34 769 s",
-                        "34 1173  250 1517  719 1517 s",
-                        "891 1517  1054 1456 c"
-                      ]
-                    }
-                  ]
+                "component": {
+                  "glyphName": "C"
+                },
+                "transform": {
+                  "xOffset": 10
+                }
+              },
+              {
+                "component": {
+                  "glyphName": "cedilla"
+                },
+                "nonSpacing": true,
+                "transform": {
+                  "xOffset": 304
                 }
               }
             ],
@@ -25126,36 +25170,20 @@
             "color": "#3989c2",
             "elements": [
               {
-                "elementData": {
-                  "contours": [
-                    {
-                      "nodes": [
-                        "797 0",
-                        "752 33  866 -80  866 -221 s",
-                        "866 -325  785 -407  696 -407 s",
-                        "548 -407  414 -292  491 -342",
-                        "526 -291",
-                        "490 -270  589 -346  687 -346 s",
-                        "751 -346  808 -294  808 -224 s",
-                        "808 -110  677 14  692 0"
-                      ]
-                    },
-                    {
-                      "nodes": [
-                        "1102 1402 {n:'.fh02'}",
-                        "1060 1350 {n:'.fh03'}",
-                        "1016 1380  928 1405  776 1405 s {n:'.sv01'}",
-                        "392 1405  245 1117  245 775 s {n:'.dh02'}",
-                        "245 473  399 97  763 97 s {n:'.sv02'}",
-                        "905 97  974 109  1043 149 {n:'.fh04'}",
-                        "1085 81 {n:'.fh01'}",
-                        "997 9  879 -17  735 -17 s {n:'.ab01'}",
-                        "373 -17  153 338  153 772 s {n:'.dh01'}",
-                        "153 1173  344 1517  760 1517 s {n:'.at01'}",
-                        "897 1517  1024 1476 c"
-                      ]
-                    }
-                  ]
+                "component": {
+                  "glyphName": "C"
+                },
+                "transform": {
+                  "xOffset": 10
+                }
+              },
+              {
+                "component": {
+                  "glyphName": "cedilla"
+                },
+                "nonSpacing": true,
+                "transform": {
+                  "xOffset": 304
                 }
               }
             ],
@@ -28026,35 +28054,20 @@
             "color": "#00cce5",
             "elements": [
               {
-                "elementData": {
-                  "contours": [
-                    {
-                      "nodes": [
-                        "664 0",
-                        "664 0  747 -91  747 -198 s",
-                        "747 -315  641 -407  523 -407 s",
-                        "392 -407  262 -318  262 -318",
-                        "333 -218",
-                        "333 -218  423 -279  499 -279 s",
-                        "548 -279  594 -244  594 -189 s",
-                        "594 -101  488 0  488 0"
-                      ]
-                    },
-                    {
-                      "nodes": [
-                        "894 67 {n:'.mh03'}",
-                        "819 16  720 -17  595 -17 s {n:'.mh04'}",
-                        "262 -17  94 269  94 577 s {n:'.sh01'}",
-                        "94 854  255 1117  600 1117 s {n:'.av01'}",
-                        "723 1117  816 1083  900 991 {n:'.mh05'}",
-                        "801 878 {n:'.mh01'}",
-                        "749 925  674 957  598 957 s {n:'.sv01'}",
-                        "374 957  289 776  289 564 s {n:'.sh02'}",
-                        "289 345  364 152  609 152 s {n:'.sv02'}",
-                        "712 152  783 181  822 208 {n:'.mh02'}"
-                      ]
-                    }
-                  ]
+                "component": {
+                  "glyphName": "c"
+                },
+                "transform": {
+                  "xOffset": -6
+                }
+              },
+              {
+                "component": {
+                  "glyphName": "cedilla"
+                },
+                "nonSpacing": true,
+                "transform": {
+                  "xOffset": 140
                 }
               }
             ],
@@ -28066,35 +28079,20 @@
             "color": "#bac000",
             "elements": [
               {
-                "elementData": {
-                  "contours": [
-                    {
-                      "nodes": [
-                        "702 0",
-                        "755 -39  801 -104  801 -171 s",
-                        "801 -303  665 -407  513 -407 s",
-                        "402 -407  277 -350  184 -290",
-                        "299 -131",
-                        "342 -157  422 -200  470 -200 s",
-                        "501 -200  534 -184  534 -147 s",
-                        "534 -90  458 -16  440 0"
-                      ]
-                    },
-                    {
-                      "nodes": [
-                        "929 93",
-                        "832 26  713 -17  572 -17 s",
-                        "213 -17  31 268  31 575 s",
-                        "31 853  205 1117  577 1117 s",
-                        "721 1117  831 1074  934 961",
-                        "783 814",
-                        "703 892  639 900  575 900 s",
-                        "420 900  362 739  362 563 s",
-                        "362 378  414 200  585 200 s",
-                        "655 200  748 240  817 288"
-                      ]
-                    }
-                  ]
+                "component": {
+                  "glyphName": "c"
+                },
+                "transform": {
+                  "xOffset": -5
+                }
+              },
+              {
+                "component": {
+                  "glyphName": "cedilla"
+                },
+                "nonSpacing": true,
+                "transform": {
+                  "xOffset": 140
                 }
               }
             ],
@@ -28107,35 +28105,20 @@
             "color": "#3989c2",
             "elements": [
               {
-                "elementData": {
-                  "contours": [
-                    {
-                      "nodes": [
-                        "633 0",
-                        "588 33  702 -80  702 -221 s",
-                        "702 -325  621 -407  532 -407 s",
-                        "384 -407  250 -292  327 -342",
-                        "362 -291",
-                        "326 -270  425 -346  523 -346 s",
-                        "587 -346  644 -294  644 -224 s",
-                        "644 -110  513 14  528 0"
-                      ]
-                    },
-                    {
-                      "nodes": [
-                        "866 46 {n:'.mh03'}",
-                        "808 8  727 -17  614 -17 s {n:'.mh04'}",
-                        "304 -17  147 271  147 579 s {n:'.sh01'}",
-                        "147 856  297 1117  619 1117 s {n:'.av01'}",
-                        "725 1117  804 1091  872 1016 {n:'.mh05'}",
-                        "816 932 {n:'.mh01'}",
-                        "788 953  703 1005  617 1005 s {n:'.sv01'}",
-                        "336 1005  228 808  228 566 s {n:'.sh02'}",
-                        "228 318  323 112  629 112 s {n:'.sv02'}",
-                        "760 112  812 133  826 142 {n:'.mh02'}"
-                      ]
-                    }
-                  ]
+                "component": {
+                  "glyphName": "c"
+                },
+                "transform": {
+                  "xOffset": -7
+                }
+              },
+              {
+                "component": {
+                  "glyphName": "cedilla"
+                },
+                "nonSpacing": true,
+                "transform": {
+                  "xOffset": 140
                 }
               }
             ],
@@ -28438,43 +28421,18 @@
             "color": "#00cce5",
             "elements": [
               {
-                "elementData": {
-                  "contours": [
-                    {
-                      "nodes": [
-                        "390 0",
-                        "200 0",
-                        "200 1055",
-                        "390 1075"
-                      ]
-                    },
-                    {
-                      "nodes": [
-                        "460 1200 {n:'.av01'}",
-                        "310 1200",
-                        "85 1500 {n:'.iv01'}",
-                        "289 1520 {n:'.at01'}"
-                      ]
-                    }
-                  ]
+                "component": {
+                  "glyphName": "dotlessi"
                 }
-              }
-            ],
-            "hints": [
-              {
-                "horizontal": true,
-                "position": 1300,
-                "thickness": 200
               },
               {
-                "flags": 6,
-                "horizontal": true,
-                "thickness": 21
-              },
-              {
-                "position": 200,
-                "thickness": 190,
-                "vertical": true
+                "component": {
+                  "glyphName": "grave"
+                },
+                "nonSpacing": true,
+                "transform": {
+                  "xOffset": -200
+                }
               }
             ],
             "name": "Regular"
@@ -28485,25 +28443,18 @@
             "color": "#bac000",
             "elements": [
               {
-                "elementData": {
-                  "contours": [
-                    {
-                      "nodes": [
-                        "447 0",
-                        "121 0",
-                        "121 1052",
-                        "447 1084"
-                      ]
-                    },
-                    {
-                      "nodes": [
-                        "526 1237",
-                        "268 1237",
-                        "4 1528",
-                        "351 1562"
-                      ]
-                    }
-                  ]
+                "component": {
+                  "glyphName": "dotlessi"
+                }
+              },
+              {
+                "component": {
+                  "glyphName": "grave"
+                },
+                "nonSpacing": true,
+                "transform": {
+                  "xOffset": -178,
+                  "yOffset": 37
                 }
               }
             ],
@@ -28516,41 +28467,22 @@
             "color": "#3989c2",
             "elements": [
               {
-                "elementData": {
-                  "contours": [
-                    {
-                      "nodes": [
-                        "344 0",
-                        "267 0",
-                        "267 1058",
-                        "344 1068"
-                      ]
-                    },
-                    {
-                      "nodes": [
-                        "407 1169 {n:'.av01'}",
-                        "347 1169",
-                        "154 1477 {n:'.iv01'}",
-                        "239 1485 {n:'.at01'}"
-                      ]
-                    }
-                  ]
+                "component": {
+                  "glyphName": "dotlessi"
+                }
+              },
+              {
+                "component": {
+                  "glyphName": "grave"
+                },
+                "nonSpacing": true,
+                "transform": {
+                  "xOffset": -201,
+                  "yOffset": -31
                 }
               }
             ],
             "flags": 0,
-            "hints": [
-              {
-                "flags": 6,
-                "horizontal": true,
-                "thickness": 21
-              },
-              {
-                "position": 267,
-                "thickness": 77,
-                "vertical": true
-              }
-            ],
             "lib": {
               "com.fontlab.caretAnchors": true
             },
@@ -28568,43 +28500,18 @@
             "color": "#00cce5",
             "elements": [
               {
-                "elementData": {
-                  "contours": [
-                    {
-                      "nodes": [
-                        "390 0",
-                        "200 0",
-                        "200 1055",
-                        "390 1075"
-                      ]
-                    },
-                    {
-                      "nodes": [
-                        "580 1520 {n:'.at01'}",
-                        "340 1200 {n:'.av01'}",
-                        "190 1200",
-                        "350 1500"
-                      ]
-                    }
-                  ]
+                "component": {
+                  "glyphName": "dotlessi"
                 }
-              }
-            ],
-            "hints": [
-              {
-                "horizontal": true,
-                "position": 1300,
-                "thickness": 200
               },
               {
-                "flags": 6,
-                "horizontal": true,
-                "thickness": 21
-              },
-              {
-                "position": 200,
-                "thickness": 190,
-                "vertical": true
+                "component": {
+                  "glyphName": "acute"
+                },
+                "nonSpacing": true,
+                "transform": {
+                  "xOffset": -250
+                }
               }
             ],
             "name": "Regular"
@@ -28615,25 +28522,21 @@
             "color": "#bac000",
             "elements": [
               {
-                "elementData": {
-                  "contours": [
-                    {
-                      "nodes": [
-                        "450 0",
-                        "124 0",
-                        "124 1052",
-                        "450 1084"
-                      ]
-                    },
-                    {
-                      "nodes": [
-                        "696 1565",
-                        "404 1237",
-                        "145 1237",
-                        "305 1533"
-                      ]
-                    }
-                  ]
+                "component": {
+                  "glyphName": "dotlessi"
+                },
+                "transform": {
+                  "xOffset": 3
+                }
+              },
+              {
+                "component": {
+                  "glyphName": "acute"
+                },
+                "nonSpacing": true,
+                "transform": {
+                  "xOffset": -221,
+                  "yOffset": 37
                 }
               }
             ],
@@ -28646,41 +28549,22 @@
             "color": "#3989c2",
             "elements": [
               {
-                "elementData": {
-                  "contours": [
-                    {
-                      "nodes": [
-                        "341 0",
-                        "264 0",
-                        "264 1058",
-                        "341 1068"
-                      ]
-                    },
-                    {
-                      "nodes": [
-                        "485 1483 {n:'.at01'}",
-                        "288 1169 {n:'.av01'}",
-                        "228 1169",
-                        "389 1473"
-                      ]
-                    }
-                  ]
+                "component": {
+                  "glyphName": "dotlessi"
+                }
+              },
+              {
+                "component": {
+                  "glyphName": "acute"
+                },
+                "nonSpacing": true,
+                "transform": {
+                  "xOffset": -232,
+                  "yOffset": -31
                 }
               }
             ],
             "flags": 0,
-            "hints": [
-              {
-                "flags": 6,
-                "horizontal": true,
-                "thickness": 21
-              },
-              {
-                "position": 264,
-                "thickness": 77,
-                "vertical": true
-              }
-            ],
             "lib": {
               "com.fontlab.caretAnchors": true
             },
@@ -28698,48 +28582,18 @@
             "color": "#00cce5",
             "elements": [
               {
-                "elementData": {
-                  "contours": [
-                    {
-                      "nodes": [
-                        "390 0",
-                        "200 0",
-                        "200 1055",
-                        "390 1075"
-                      ]
-                    },
-                    {
-                      "nodes": [
-                        "581 1220 {n:'.av01'}",
-                        "431 1220",
-                        "331 1372",
-                        "301 1460 {n:'.iv01'}",
-                        "271 1373",
-                        "170 1220 {n:'.av02'}",
-                        "20 1220",
-                        "196 1500",
-                        "396 1520 {n:'.at01'}"
-                      ]
-                    }
-                  ]
+                "component": {
+                  "glyphName": "dotlessi"
                 }
-              }
-            ],
-            "hints": [
-              {
-                "horizontal": true,
-                "position": 1300,
-                "thickness": 200
               },
               {
-                "flags": 6,
-                "horizontal": true,
-                "thickness": 21
-              },
-              {
-                "position": 200,
-                "thickness": 190,
-                "vertical": true
+                "component": {
+                  "glyphName": "circumflex"
+                },
+                "nonSpacing": true,
+                "transform": {
+                  "xOffset": -199
+                }
               }
             ],
             "name": "Regular"
@@ -28750,30 +28604,21 @@
             "color": "#bac000",
             "elements": [
               {
-                "elementData": {
-                  "contours": [
-                    {
-                      "nodes": [
-                        "448 0",
-                        "122 0",
-                        "122 1052",
-                        "448 1084"
-                      ]
-                    },
-                    {
-                      "nodes": [
-                        "639 1257",
-                        "424 1257",
-                        "354 1360",
-                        "324 1487",
-                        "294 1360",
-                        "213 1257",
-                        "-17 1257",
-                        "156 1532",
-                        "452 1561"
-                      ]
-                    }
-                  ]
+                "component": {
+                  "glyphName": "dotlessi"
+                },
+                "transform": {
+                  "xOffset": 1
+                }
+              },
+              {
+                "component": {
+                  "glyphName": "circumflex"
+                },
+                "nonSpacing": true,
+                "transform": {
+                  "xOffset": -175,
+                  "yOffset": 37
                 }
               }
             ],
@@ -28786,46 +28631,22 @@
             "color": "#3989c2",
             "elements": [
               {
-                "elementData": {
-                  "contours": [
-                    {
-                      "nodes": [
-                        "342 0",
-                        "265 0",
-                        "265 1058",
-                        "342 1068"
-                      ]
-                    },
-                    {
-                      "nodes": [
-                        "533 1189 {n:'.av01'}",
-                        "437 1189",
-                        "311 1382",
-                        "283 1438 {n:'.iv01'}",
-                        "253 1385",
-                        "134 1189 {n:'.av02'}",
-                        "52 1189",
-                        "230 1474",
-                        "350 1487 {n:'.at01'}"
-                      ]
-                    }
-                  ]
+                "component": {
+                  "glyphName": "dotlessi"
+                }
+              },
+              {
+                "component": {
+                  "glyphName": "circumflex"
+                },
+                "nonSpacing": true,
+                "transform": {
+                  "xOffset": -200,
+                  "yOffset": -31
                 }
               }
             ],
             "flags": 0,
-            "hints": [
-              {
-                "flags": 6,
-                "horizontal": true,
-                "thickness": 21
-              },
-              {
-                "position": 265,
-                "thickness": 77,
-                "vertical": true
-              }
-            ],
             "lib": {
               "com.fontlab.caretAnchors": true
             },
@@ -28843,51 +28664,18 @@
             "color": "#00cce5",
             "elements": [
               {
-                "elementData": {
-                  "contours": [
-                    {
-                      "nodes": [
-                        "390 0",
-                        "200 0",
-                        "200 1055",
-                        "390 1075"
-                      ]
-                    },
-                    {
-                      "nodes": [
-                        "0 1500",
-                        "200 1500 {n:'.fh01'}",
-                        "200 1300",
-                        "0 1300"
-                      ]
-                    },
-                    {
-                      "nodes": [
-                        "400 1500",
-                        "600 1500",
-                        "600 1300",
-                        "400 1300"
-                      ]
-                    }
-                  ]
+                "component": {
+                  "glyphName": "dotlessi"
                 }
-              }
-            ],
-            "hints": [
-              {
-                "horizontal": true,
-                "position": 1300,
-                "thickness": 200
               },
               {
-                "flags": 6,
-                "horizontal": true,
-                "thickness": 21
-              },
-              {
-                "position": 200,
-                "thickness": 190,
-                "vertical": true
+                "component": {
+                  "glyphName": "dieresis"
+                },
+                "nonSpacing": true,
+                "transform": {
+                  "xOffset": -300
+                }
               }
             ],
             "name": "Regular"
@@ -28898,33 +28686,21 @@
             "color": "#bac000",
             "elements": [
               {
-                "elementData": {
-                  "contours": [
-                    {
-                      "nodes": [
-                        "448 0",
-                        "122 0",
-                        "122 1052",
-                        "448 1084"
-                      ]
-                    },
-                    {
-                      "nodes": [
-                        "-46 1537",
-                        "230 1537",
-                        "230 1271",
-                        "-46 1271"
-                      ]
-                    },
-                    {
-                      "nodes": [
-                        "354 1537",
-                        "630 1537",
-                        "630 1271",
-                        "354 1271"
-                      ]
-                    }
-                  ]
+                "component": {
+                  "glyphName": "dotlessi"
+                },
+                "transform": {
+                  "xOffset": 1
+                }
+              },
+              {
+                "component": {
+                  "glyphName": "dieresis"
+                },
+                "nonSpacing": true,
+                "transform": {
+                  "xOffset": -270,
+                  "yOffset": 37
                 }
               }
             ],
@@ -28937,64 +28713,22 @@
             "color": "#3989c2",
             "elements": [
               {
-                "elementData": {
-                  "contours": [
-                    {
-                      "nodes": [
-                        "342 0",
-                        "265 0",
-                        "265 1058",
-                        "342 1068"
-                      ]
-                    },
-                    {
-                      "id": "contour.83",
-                      "nodes": [
-                        "39 1469",
-                        "175 1469 {n:'.fh01'}",
-                        "175 1324",
-                        "39 1324"
-                      ]
-                    },
-                    {
-                      "nodes": [
-                        "439 1469",
-                        "576 1469",
-                        "576 1324",
-                        "439 1324"
-                      ]
-                    }
-                  ]
+                "component": {
+                  "glyphName": "dotlessi"
+                }
+              },
+              {
+                "component": {
+                  "glyphName": "dieresis"
                 },
-                "id": "element.65"
+                "nonSpacing": true,
+                "transform": {
+                  "xOffset": -327,
+                  "yOffset": -31
+                }
               }
             ],
             "flags": 0,
-            "hints": [
-              {
-                "horizontal": true,
-                "nodeThickness": {
-                  "nodeNode": {
-                    "contour": "contour.83",
-                    "element": "element.65",
-                    "index": 1,
-                    "point": "175 1469"
-                  }
-                },
-                "position": 1324,
-                "thickness": 145
-              },
-              {
-                "flags": 6,
-                "horizontal": true,
-                "thickness": 21
-              },
-              {
-                "position": 265,
-                "thickness": 77,
-                "vertical": true
-              }
-            ],
             "lib": {
               "com.fontlab.caretAnchors": true
             },
@@ -73264,7 +72998,7 @@
         "unicode": "0000"
       }
     ],
-    "glyphsCount": 593,
+    "glyphsCount": 594,
     "hinting": {
       "codePPM": 80,
       "gasp": [
