@@ -163,10 +163,9 @@ contours in combining marks. In accented letters, keep the accent as contours
 and the reference to the base where available. The letter still receives
 additional marks after Unicode shaping selects its precomposed glyph.
 
-For both faces, use FontLab 9's built-in **Variable TT** profile. It exports
+For Flightline Code, use FontLab 9's built-in **Variable TT** profile. It exports
 variable mark attachment from the anchors and respects intermediate layers that
-apply to only a few glyphs. The older **Flightline Variable TT** profile in
-`sources/vfj/` was made for FontLab 8.4.
+apply to only a few glyphs.
 
 Keep construction elements on separate guide layers (as in `indianrupee`):
 extra elements on one master can stop its outline from varying. For shared
@@ -182,6 +181,26 @@ case the following `x` should start in the next cell.
 After exporting both TTFs, run `python3 scripts/test_exported_marks.py` with
 fontTools installed to check that the exported fonts include every attachment
 pair declared in the VFJs.
+
+## Proportional Flightline style names
+
+Keep only `wght` in the Flightline VFJs. Define all six weight labels in
+`axisInstances` at the design coordinates in `axisGraph`. Even a hidden,
+fixed `ital` axis in FontLab 9 goes into `fvar`. Instead, post-processing
+adds the fixed upright or italic attribute to STAT as in
+[OpenType STAT example 5](https://learn.microsoft.com/en-us/typography/opentype/spec/stat#example-5-a-family-comprised-of-a-non-italic-variable-font-plus-an-italic-variable-font).
+
+For direct exports, copy `scripts/prepare_variable_font.py` into the FontLab 9
+user data folder. In File > Export Profiles, import
+`sources/vfj/Flightline-Variable-TT.fl_profile`. Select **Flightline Variable TT**
+when exporting either proportional face. This profile uses FontLab 9's
+Variable TT settings and runs the STAT hook, preserving the exported hints.
+
+Alternatively, export with **Variable TT** and run the command-line finalizer
+below on each face. It adds the same STAT metadata and removes hints.
+Check both outputs with `python3 scripts/test_exported_stat.py` (requires
+fontTools). Pass the directory containing the two TTFs if they are outside
+`ttf/variable`.
 
 ## TrueType hinting
 

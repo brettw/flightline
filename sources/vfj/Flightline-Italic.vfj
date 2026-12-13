@@ -12,8 +12,24 @@
         },
         "axisInstances": [
           {
+            "name": "Thin",
+            "value": 150
+          },
+          {
+            "name": "ExtraLight",
+            "value": 233
+          },
+          {
+            "name": "Light",
+            "value": 317
+          },
+          {
             "name": "(Regular)",
             "value": 400
+          },
+          {
+            "name": "Medium",
+            "value": 550
           },
           {
             "name": "Bold",
@@ -10520,19 +10536,19 @@
                   "contours": [
                     {
                       "nodes": [
-                        "1185.33 1108.07",
-                        "567.333 -37.833",
-                        "379.333 -384.333  293.667 -485.5  149.5 -480 s",
-                        "98.167 -478.167  87.833 -477.667  21.667 -427.167",
-                        "62.833 -381",
-                        "64.333 -381.167  101.667 -407  130.333 -406.333 s",
-                        "254.167 -406  294.833 -330.5  473.667 -47",
-                        "260.578 1100",
-                        "315.624 1105.95",
-                        "503.667 109",
-                        "528.833 83.667",
-                        "564.333 109",
-                        "1095.25 1100"
+                        "1202 1109 {n:'.sh02'}",
+                        "582 -38 s {n:'.ih01'}",
+                        "527 -140  352 -480  165 -480 s {n:'.av01'}",
+                        "114 -480  70 -459  39 -428",
+                        "91.3066 -360.622 {n:'.ih02'}",
+                        "119.437 -380.869  141.372 -391.683  164.313 -394 s {n:'.sv01'}",
+                        "283.353 -406.025  438.978 -131.043  486 -40 {n:'.ab01'}",
+                        "277 1100 {n:'.sh04'}",
+                        "363 1109 {n:'.sh03'}",
+                        "541 138",
+                        "543 16 {n:'.ah01'}",
+                        "579 133",
+                        "1104 1100 {n:'.sh01'}"
                       ]
                     }
                   ]
@@ -68378,7 +68394,7 @@
       "license": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: http://scripts.sil.org/OFL",
       "licenseURL": "http://scripts.sil.org/OFL",
       "manufacturer": "AIRBUS",
-      "sgn": "Flightline",
+      "sgn": "Flightline Thin",
       "tfn": "Flightline",
       "trademark": "PolarSys, PolarSys B612 and B612 are trademarks of The Eclipse Foundation",
       "unicodeRange": "00000000000000005000e0fb800000af",
@@ -72222,7 +72238,7 @@
             {
               "name": "fig",
               "position": 1520,
-              "tagsString": "fig,uc",
+              "tagsString": "uc,fig",
               "value": 5
             }
           ],

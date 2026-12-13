@@ -12,8 +12,24 @@
         },
         "axisInstances": [
           {
+            "name": "Thin",
+            "value": 150
+          },
+          {
+            "name": "ExtraLight",
+            "value": 233
+          },
+          {
+            "name": "Light",
+            "value": 317
+          },
+          {
             "name": "(Regular)",
             "value": 400
+          },
+          {
+            "name": "Medium",
+            "value": 550
           },
           {
             "name": "Bold",
@@ -18789,11 +18805,11 @@
                       "nodes": [
                         "1002 1109 {n:'.sh02'}",
                         "584 -38 s {n:'.ih01'}",
-                        "546.848 -139.945  432 -480  245 -480 s {n:'.av01'}",
+                        "547 -140  432 -480  245 -480 s {n:'.av01'}",
                         "194 -480  146 -459  110 -428",
                         "155 -352 {n:'.ih02'}",
-                        "170 -365  216 -392  245 -392 s {n:'.sv01'}",
-                        "348 -392  438 -170  489 -43 {n:'.ab01'}",
+                        "191 -383  216 -392  245 -392 s {n:'.sv01'}",
+                        "361 -392  458 -134  492 -50 {n:'.ab01'}",
                         "78 1100 {n:'.sh04'}",
                         "165 1110 {n:'.sh03'}",
                         "514 139",
@@ -73291,7 +73307,7 @@
       "license": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: http://scripts.sil.org/OFL",
       "licenseURL": "http://scripts.sil.org/OFL",
       "manufacturer": "AIRBUS",
-      "sgn": "Flightline",
+      "sgn": "Flightline Thin",
       "tfn": "Flightline",
       "trademark": "PolarSys, PolarSys B612 and B612 are trademarks of The Eclipse Foundation",
       "unicodeRange": "00000000000000005000e0fb800000af",
