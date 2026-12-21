@@ -110,15 +110,9 @@ AUDIT_BLOCKS: tuple[AuditBlock, ...] = (
 # glyphs. Points outside Cascadia's row box keep proportional overshoot in
 # Flightline, preserving the intentional row-to-row overlap in .stypo glyphs.
 #
-# Vertical strokes were hand-extended in the VFJ sources after import, because
-# Mac apps round the row height up and the .stypo glyphs' small overlap leaves
-# seams between rows. This covers Box Drawing, the vertical-bar Block Elements
-# (U+2589-258F, U+2590, U+2595), and the Legacy Computing vertical eighths,
-# corner pieces, and right blocks (U+1FB70-1FB75, U+1FB7C-1FB7F,
-# U+1FB87-1FB8B). Stroke ends at the row top sit at 2385, 318 units above it,
-# and ends at the row bottom at -604, 104 below it (matching the horizontal
-# box-drawing overshoot). Corner pieces only extend the open end of their
-# stroke. Re-importing those glyphs would undo that.
+# Box Drawing still has hand-extended vertical strokes in the VFJs. Importing
+# those glyphs again would undo that. Solid blocks use extend_block_edges()
+# after this transform so rounding the terminal cell size doesn't expose seams.
 VERTICAL_TILE_TRANSFORM_BLOCKS: tuple[VerticalTileTransformBlock, ...] = (
     VerticalTileTransformBlock(
         "Box Drawing",
@@ -285,10 +279,10 @@ def flightline_paths() -> list[Path]:
             return (1, path.name)
         return (2, path.name)
 
-    paths = sorted(FLIGHTLINE_DIR.glob("Flightline*.vfj"), key=sort_key)
+    paths = sorted(FLIGHTLINE_DIR.glob("FlightlineCode-*.vfj"), key=sort_key)
     if len(paths) != 2:
         raise SystemExit(
-            f"{relative_path(FLIGHTLINE_DIR)}: expected exactly 2 Flightline*.vfj files, "
+            f"{relative_path(FLIGHTLINE_DIR)}: expected exactly 2 FlightlineCode-*.vfj files, "
             f"found {len(paths)}"
         )
     return paths
@@ -551,6 +545,52 @@ def apply_vertical_tile_transform(
     return modified
 
 
+def extend_block_edges(glyph: dict[str, Any], codepoint: int) -> None:
+    """Extend solid tiles only at cell boundaries, keeping interior divisions fixed."""
+    if not (
+        0x2580 <= codepoint <= 0x2590  # exclude the three shades
+        or 0x2594 <= codepoint <= 0x259F
+        or 0x1FB00 <= codepoint <= 0x1FB3B  # sextants
+        or 0x1FB70 <= codepoint <= 0x1FB80  # eighths and corners
+        or 0x1FB82 <= codepoint <= 0x1FB8B  # upper and right fractions
+        or codepoint in (0x1FBCE, 0x1FBCF)  # thirds
+        or 0x1CD00 <= codepoint <= 0x1CDE5  # octants
+        or 0x1CE90 <= codepoint <= 0x1CEAF  # sixteenths and related blocks
+    ):
+        return
+
+    x_edges = {0: -64, 1200: 1264}
+    y_edges = {FLIGHTLINE_TILE_ROW_BOTTOM: -564, FLIGHTLINE_TILE_ROW_TOP: 2291}
+    # Preserve the longer vertical strokes used to bridge rounded Mac rows.
+    if (
+        0x2589 <= codepoint <= 0x2590
+        or codepoint == 0x2595
+        or 0x1FB70 <= codepoint <= 0x1FB75
+        or 0x1FB87 <= codepoint <= 0x1FB8B
+    ):
+        y_edges = {FLIGHTLINE_TILE_ROW_BOTTOM: -604, FLIGHTLINE_TILE_ROW_TOP: 2385}
+
+    # Extend only the open ends of one-eighth strokes. Otherwise the top
+    # border grows much heavier than the bottom and no longer fits its corners.
+    if codepoint in (0x258F, 0x2595):
+        x_edges = {}
+    elif codepoint in (0x2581, 0x2594, 0x1FB80):
+        y_edges = {}
+    elif 0x1FB7C <= codepoint <= 0x1FB7F:
+        x_edges = {1200: 1264} if codepoint in (0x1FB7C, 0x1FB7D) else {0: -64}
+        if codepoint in (0x1FB7C, 0x1FB7F):
+            y_edges = {FLIGHTLINE_TILE_ROW_TOP: 2385}
+        else:
+            y_edges = {FLIGHTLINE_TILE_ROW_BOTTOM: -604}
+
+    for layer in glyph["layers"]:
+        for element in layer["elements"]:
+            for contour in element["elementData"]["contours"]:
+                for index, node in enumerate(contour["nodes"]):
+                    x, y = map(int, node.split())
+                    contour["nodes"][index] = f"{x_edges.get(x, x)} {y_edges.get(y, y)}"
+
+
 def cloned_glyph(
     source_glyph: dict[str, Any],
     spec: GlyphCopySpec,
@@ -633,6 +673,7 @@ def copy_to_flightline_file(
         ):
             transformed.setdefault(transform_block.label, []).append(spec)
 
+        extend_block_edges(glyph, spec.codepoint)
         result = replace_or_append_glyph(glyphs, glyph)
         if result == "added":
             added += 1
