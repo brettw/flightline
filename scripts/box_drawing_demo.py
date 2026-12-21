@@ -4,6 +4,7 @@
 from __future__ import annotations
 
 import argparse
+import json
 import unicodedata
 from dataclasses import dataclass
 from pathlib import Path
@@ -11,7 +12,7 @@ from pathlib import Path
 
 BOX_DRAWING_START = 0x2500
 BOX_DRAWING_END = 0x257F
-GLYPH_LIST_PATH = Path(__file__).resolve().with_name("glyphs_from_cascadia.txt")
+FONT_SOURCE = Path(__file__).resolve().parents[1] / "sources" / "vfj" / "FlightlineCode-Regular.vfj"
 
 
 @dataclass(frozen=True)
@@ -60,26 +61,19 @@ def parse_args() -> argparse.Namespace:
 
 
 def load_box_drawing_names() -> dict[int, str]:
-    names: dict[int, str] = {}
-
     try:
-        lines = GLYPH_LIST_PATH.read_text(encoding="utf-8").splitlines()
+        glyphs = json.loads(FONT_SOURCE.read_bytes())["font"]["glyphs"]
     except OSError:
-        return names
+        return {}
 
-    for line in lines:
-        parts = line.split()
-        if len(parts) != 2 or not parts[0].startswith("U+"):
-            continue
-
-        try:
-            codepoint = int(parts[0][2:], 16)
-        except ValueError:
-            continue
-
-        if BOX_DRAWING_START <= codepoint <= BOX_DRAWING_END:
-            names[codepoint] = parts[1].removesuffix(".stypo")
-
+    names: dict[int, str] = {}
+    for glyph in glyphs:
+        codes = glyph.get("unicodes", [])
+        if glyph.get("unicode"):
+            codes = [int(glyph["unicode"], 16)]
+        for codepoint in codes:
+            if BOX_DRAWING_START <= codepoint <= BOX_DRAWING_END:
+                names[codepoint] = glyph["name"]
     return names
 
 
@@ -111,9 +105,9 @@ def print_columns(rows: list[tuple[str, str]], label_width: int = 27) -> None:
 def print_demo(names: dict[int, str]) -> None:
     glyph_count = len(names)
     source_note = (
-        f"{glyph_count} glyphs from {GLYPH_LIST_PATH.name}"
+        f"{glyph_count} glyphs from {FONT_SOURCE.name}"
         if glyph_count
-        else f"glyph names unavailable; expected {GLYPH_LIST_PATH.name}"
+        else f"glyph names unavailable from {FONT_SOURCE.name}"
     )
 
     print("Flightline box drawing demo")
@@ -213,7 +207,7 @@ def print_catalog(names: dict[int, str], include_names: bool) -> None:
     ]
     if missing:
         values = " ".join(f"U+{codepoint:04X}" for codepoint in missing)
-        print(f"\nMissing from {GLYPH_LIST_PATH.name}: {values}")
+        print(f"\nMissing from {FONT_SOURCE.name}: {values}")
 
     if include_names:
         section("Flightline Glyph Names")
